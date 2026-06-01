@@ -1,0 +1,29 @@
+# Environment
+.env
+.env.local
+.env.production
+
+# Backend
+backend/.gradle/
+backend/build/
+backend/src/main/java/com/aicontext/app/generated/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Extension
+extension/node_modules/
+extension/.plasmo/
+extension/build/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.class
